@@ -1,0 +1,178 @@
+<!--
+  Diana Williams Portfolio
+  
+  Local Setup Instructions:
+  1. Save as index.html
+  2. Double-click to open in browser, or run `python -m http.server 8000` in the folder and go to localhost:8000
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diana Williams | Software Developer & UI/UX Designer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">DW</a>
+            <ul class="nav-list">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-content fade-in">
+                <p class="hero-greeting">Hi, I'm</p>
+                <h1 class="hero-name">Diana Williams.</h1>
+                <h2 class="hero-tagline">Software Developer & UI/UX Designer</h2>
+                <p class="hero-description">I build digital experiences that are functional, accessible, and visually stunning. Currently focused on building human-centered products at the intersection of design and code.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn">View My Work</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container fade-in">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>I am a highly motivated Software Developer and UI/UX Designer with a passion for creating seamless user experiences. With a background in both technical development and creative design, I bridge the gap between complex logic and elegant interfaces.</p>
+                        <p>My approach is rooted in user-centered design principles, ensuring that every project I touch is not only beautiful but also intuitive and accessible to all users. I thrive on solving difficult problems and constantly learning new technologies.</p>
+                        <p>When I'm not coding or designing, you can find me exploring new UI trends, contributing to open-source projects, or perfecting my craft through personal experiments.</p>
+                    </div>
+                    <div class="about-skills">
+                        <h3 class="skills-subtitle">Key Skills</h3>
+                        <ul class="skills-list">
+                            <li>Modern Web Development</li>
+                            <li>Interface Design</li>
+                            <li>System Architecture</li>
+                            <li>Mobile-First Approach</li>
+                            <li>Agile Methodologies</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section bg-alt">
+            <div class="container fade-in">
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">HTML5</div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">CSS3</div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">JavaScript</div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">React</div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">Figma</div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">UI Design</div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">Git</div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">Responsive Design</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container fade-in">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <!-- Placeholder visual -->
+                            <div class="project-visual bg-gradient-1"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Project One</h3>
+                            <p class="project-description">A sophisticated web application focused on data visualization and real-time user collaboration.</p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>D3.js</span>
+                                <span>Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-visual bg-gradient-2"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Project Two</h3>
+                            <p class="project-description">An e-commerce platform redesign with a focus on mobile-first accessibility and speed optimization.</p>
+                            <div class="project-tags">
+                                <span>JavaScript</span>
+                                <span>SCSS</span>
+                                <span>Shopify</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-visual bg-gradient-3"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Project Three</h3>
+                            <p class="project-description">A custom UI toolkit built for rapid prototyping and consistent branding across multiple platforms.</p>
+                            <div class="project-tags">
+                                <span>Figma</span>
+                                <span>UI Design</span>
+                                <span>System</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container fade-in">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-content">
+                    <p>I'm currently looking for new opportunities and my inbox is always open. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                    <div class="contact-cta">
+                        <a href="mailto:hello@dianawilliams.dev" class="btn">Say Hello</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Diana Williams. Built with passion and code.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
